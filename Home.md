@@ -4,4 +4,4 @@ Welcome to the my Wiki, expressly for this repository, by the name of **html_css
 
 _**Disclaimer**: This repository is for demonstrative purposes only. Noob programmers allowed only (although, if you already know how to code, you may still view this repository)._
 
-_**P.S.**, Check out my Wiki hosted by **GitHub Pages** by [clicking here](https://amayarora.github.io/)!_
+_**P.S.**, Check out my Wiki hosted by **[GitHub Pages](https://pages.github.com)** by [clicking here](https://amayarora.github.io/)!_
